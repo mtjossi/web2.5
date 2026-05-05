@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# Firebase
+.firebase/
+
+# Env
+.env*.local
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
